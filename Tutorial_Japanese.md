@@ -1,7 +1,3 @@
-_Tutorial of bayon in Japanese_
-
-
-
 # はじめに #
 
 bayonは汎用的に利用できる[データクラスタリング](http://ja.wikipedia.org/wiki/データ・クラスタリング)ツールで、現在は Repeated Bisection法 と [K-means法](http://ja.wikipedia.org/wiki/K-means%E6%B3%95) に対応しています。
